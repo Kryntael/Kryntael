@@ -22,7 +22,7 @@ Building clean daily-driver Android apps and custom high-efficiency media player
 | Repository | Description | Stack | License |
 | :--- | :--- | :---: | :---: |
 | [**aura-osc**](https://github.com/Kryntael/aura-osc) | Experimental alpha layered custom skin & OSC for mpv — zero dependencies, 5 switchable styles, 4 color palettes, pure ASS vector overlays | `Lua` | `LGPL-2.1` |
-| [**mpv-rtx3050-skin**](https://github.com/Kryntael/mpv-rtx3050-skin) | Custom mpv Glass Cinema Dark skin & RTX 3050 6GB laptop config for Anime, Movies & TV Shows (Windows 11) | `GLSL` · `Lua` | `MIT` *(+ 3rd-party notices)* |
+| [**mpv-rtx3050-skin**](https://github.com/Kryntael/mpv-rtx3050-skin) | Custom mpv Glass Cinema Dark skin & RTX 3050 6GB laptop config for Anime, Movies & TV Shows (Windows 11) | `GLSL` · `Lua` | *MIT planned* |
 
 ### Currently Building
 
@@ -40,4 +40,4 @@ Building clean daily-driver Android apps and custom high-efficiency media player
 
 ### Licensing & Attribution
 
-All original repositories and forks respect upstream open-source licenses (`MIT`, `Apache-2.0`, `LGPL-2.1`, `GPL-3.0`) and include attribution for bundled third-party scripts, shaders, and libraries.
+All original repositories and forks aim to respect upstream open-source licenses (`MIT`, `Apache-2.0`, `LGPL-2.1`, `GPL-3.0`) and include clear attribution for bundled third-party scripts, shaders, and libraries.
