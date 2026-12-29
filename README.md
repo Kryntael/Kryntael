@@ -21,12 +21,9 @@ Building clean daily-driver Android apps and custom high-efficiency media player
 
 | Repository | Description | Stack | License |
 | :--- | :--- | :---: | :---: |
+| [**seon-camera**](https://github.com/Kryntael/seon-camera) | Analog 35mm / CCD vintage film, Polaroid frame & CameraX Pro camera app for Android | `Kotlin` · `Compose` · `CameraX` | `MIT` |
 | [**aura-osc**](https://github.com/Kryntael/aura-osc) | Experimental alpha layered custom skin & OSC for mpv — zero dependencies, 5 switchable styles, 4 color palettes, pure ASS vector overlays | `Lua` | `LGPL-2.1` |
 | [**mpv-rtx3050-skin**](https://github.com/Kryntael/mpv-rtx3050-skin) | Custom mpv Glass Cinema Dark skin & RTX 3050 6GB laptop config for Anime, Movies & TV Shows (Windows 11) | `GLSL` · `Lua` | *MIT planned* |
-
-### Currently Building
-
-- **SEON (선)** — An analog 35mm / CCD vintage film, Polaroid frame & CameraX Pro camera app for Android (`Kotlin` · `Jetpack Compose` · `CameraX 1.6.2`). *(Currently in private/local beta testing — coming soon.)*
 
 ### Forks & Personal Android Builds
 
